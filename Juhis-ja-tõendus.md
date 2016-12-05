@@ -18,6 +18,7 @@ Küljemenüü ongi kõigil lehtedel, peale avalehe, ja sealt pääseb ligi kõig
 #### Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab. 
 #### Saidil on töötav otsing (nt Google Custom Search).
 #### Saidil on töötav RSS viide.
+https://stenverkoop.ee/feed/ siit kättesaadav.
 #### Saidil on saidikaart XML kujul (ingl sitemap).
 #### Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).
 Tuli kaasa teemaga, avalehel näha kui ekraan väiksemaks venitada.
