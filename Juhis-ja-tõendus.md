@@ -23,7 +23,7 @@ https://stenverkoop.ee/feed/ siit kättesaadav.
 #### Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).
 Tuli kaasa teemaga, avalehel näha kui ekraan väiksemaks venitada.
 #### Saidi kujundus töötab hästi mobiilsel seadmel.
-Saidil on olemas mobiiliversioon.
+Saidil on olemas mobiiliversioon.<br>
 ![](http://i.imgur.com/K6TGn3k.png)
 #### Saidil on varundamine väljaspool serverit (andmebaas ja failid).
 #### Saidil on genereeritud sobivad favicon’id.
