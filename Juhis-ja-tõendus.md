@@ -4,10 +4,13 @@ https://stenverkoop.ee/ HTTPS on olemas ja kustutatud sai automaatselt genereeri
 Põhiliselt Lorem Ipsum ja mõned fotod, aga piisavas mahus sisu on olemas küll.
 #### Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms või nt postitusele lugemise aeg nagu Medium keskkonnas. E-poe puhul on tootel eriväli nt kaunisus (1-10) vms.
 Kasutan pluginat, mis lisab postitusele lugemiseks kuluva aja.
+![](http://i.imgur.com/y96g1V1.png)
 #### Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.
 DISQUS abil saab lisada blogipostitustele kommentaare.
+![](http://i.imgur.com/fgMoWbj.png)
 #### Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.
-Teemaga tuli kaasa kontaktivorm ja juurde sai panud reCAPTCHA.
+Minu valitud teemaga tuli kaasa kontaktivorm ja juurde sai panud reCAPTCHA.
+![](http://i.imgur.com/0ivdesF.png)
 #### Saidile on lisatud Google Analytics.
 #### Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
 Küljemenüü ongi kõigil lehtedel, peale avalehe, ja sealt pääseb ligi kõigile alamlehtedele.
