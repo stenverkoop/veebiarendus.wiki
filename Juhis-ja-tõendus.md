@@ -33,5 +33,3 @@ Saidil on olemas mobiiliversioon.<br>
 Varundamisega tegeleb selline plugin nagu: Dropbox Backup & Restore.
 #### Saidil on genereeritud sobivad favicon’id.
 #### Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
-#### Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
-Tehtud
