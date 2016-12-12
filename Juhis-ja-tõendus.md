@@ -12,9 +12,11 @@ DISQUS abil saab lisada blogipostitustele kommentaare.
 Minu valitud teemaga tuli kaasa kontaktivorm ja juurde sai panud reCAPTCHA.
 ![](http://i.imgur.com/0ivdesF.png)
 #### Saidile on lisatud Google Analytics.
+![](https://i.imgur.com/c8sjW9N.png)
 #### Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
 Küljemenüü ongi kõigil lehtedel, peale avalehe, ja sealt pääseb ligi kõigile alamlehtedele.
 #### Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
+![](https://i.imgur.com/z1DIQ33.png)
 #### Saidil on erilahendusena korralikud Not Found 404 ja Site Down 500 lehed (mõtteid). Leht on tavaliselt maas siis kui arendaja midagi uuendab või parandab. 
 #### Saidil on töötav otsing (nt Google Custom Search).
 #### Saidil on töötav RSS viide.
@@ -26,6 +28,8 @@ Tuli kaasa teemaga, avalehel näha kui ekraan väiksemaks venitada.
 Saidil on olemas mobiiliversioon.<br>
 ![](http://i.imgur.com/K6TGn3k.png)
 #### Saidil on varundamine väljaspool serverit (andmebaas ja failid).
+Varundamisega tegeleb selline plugin nagu: Dropbox Backup & Restore.
 #### Saidil on genereeritud sobivad favicon’id.
 #### Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
 #### Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
+Tehtud
