@@ -35,3 +35,4 @@ Varundamisega tegeleb selline plugin nagu: Dropbox Backup & Restore.
 #### Saidil on genereeritud sobivad favicon’id.
 ![](https://i.imgur.com/GnWrAob.png)
 #### Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
+Lisatud A/B testimine võrreldakse kahte erinevat avalehte. 
