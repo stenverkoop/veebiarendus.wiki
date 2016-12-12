@@ -24,6 +24,7 @@ https://stenverkoop.ee/404 olemas.
 #### Saidil on töötav RSS viide.
 https://stenverkoop.ee/feed/ siit kättesaadav.
 #### Saidil on saidikaart XML kujul (ingl sitemap).
+[https://stenverkoop.ee/sitemap.xml](https://stenverkoop.ee/sitemap.xml)
 #### Saidil on kasutusel kohanduvad pildid (kes julgeb siis Art Directioniga).
 Tuli kaasa teemaga, avalehel näha kui ekraan väiksemaks venitada.
 #### Saidi kujundus töötab hästi mobiilsel seadmel.
@@ -32,4 +33,5 @@ Saidil on olemas mobiiliversioon.<br>
 #### Saidil on varundamine väljaspool serverit (andmebaas ja failid).
 Varundamisega tegeleb selline plugin nagu: Dropbox Backup & Restore.
 #### Saidil on genereeritud sobivad favicon’id.
+![](https://i.imgur.com/GnWrAob.png)
 #### Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
